@@ -1,0 +1,5 @@
+[Variables]
+; 1. Get a free API token at https://alerts.in.ua/api-request
+; 2. Paste it below
+; 3. Rename this file from Token.inc.example to Token.inc
+ApiToken=YOUR_TOKEN_HERE
