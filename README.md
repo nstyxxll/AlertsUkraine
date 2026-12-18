@@ -4,7 +4,7 @@ AlertsUkraine — a small, always-on-top desktop Rainmeter widget (skin) for Win
 ! Disclaimer: This widget is informational only. Do not rely on it for safety decisions. Always follow official alert channels.
 
 Features:
-- Live alert status per region: ALERT (red) or Clear (green)
+- Live alert status per region: High risk (red level), Medium risk (yellow level) or Clear
 - Choose up to 5 regions out of 26 in a built-in Settings window
 - Your selection is saved and restored after restarting Rainmeter
 - Click the title to open the full web version of the alert map
@@ -16,7 +16,10 @@ Installation:
 3. Open Rainmeter and click Manage option. From the list of available skins choose AlertsUkraine.ini and click Load
 4. If nothing appears try clicking Refresh all button
 
-Alert data is provided by https://ubilling.net.ua/aerialalerts/
+Alert data is provided by https://alerts.in.ua
+
+! NOTE !
+Latest's release API token is not public. You may request a token by visiting https://alerts.in.ua/api-request. Or download an older version of widget.
 
 License: Creative Commons BY-NC-SA 3.0
 
